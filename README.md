@@ -1,70 +1,96 @@
-<h1 align="center">Hey 👋 I'm Aman Bagale</h1>
-<h3 align="center">Computer Engineering Undergrad at Pulchowk Campus</h3>
+<h1 align="center">Aman Bagale</h1>
 
-- 🔭 I’m currently learning **DeepLearning**
+<h3 align="center">
+  Computer Engineering · Backend Engineering · Applied AI
+</h3>
 
-- 📫 How to reach me **amanbagale20@gmail.com**
-
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=a-mancodesss)
-<p align="left">
+<p align="center">
+  Building software, exploring systems, and working at the intersection of engineering and AI.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a> 
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a> 
-  <a href="https://go.dev/" target="_blank" rel="noreferrer">
-    <img src="https://go.dev/blog/go-brand/Go-Logo/SVG/Go-Logo_Blue.svg" alt="golang" width="60" height="60"/>
-  </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a> 
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/>
-  
-  <!-- Tools & Frameworks -->
-  <a href="https://bun.sh/" target="_blank" rel="noreferrer">
-    <img src="https://bun.sh/logo.svg" alt="bun" width="40" height="40"/>
-  </a> 
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-  </a> 
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-  </a> 
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a> 
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a> 
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-  </a> 
-  <a href="https://www.nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-  </a> 
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-  </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a> 
-  <a href="https://www.svgrepo.com/show/354113/nextjs-icon.svg" target="_blank" rel="noreferrer">
-    <img src="https://www.svgrepo.com/show/354113/nextjs-icon.svg" alt="nextjs" width="40" height="40"/>
-  </a> 
-  <a href="https://www.tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  </a> 
-  <a href="https://zustand-demo.pmnd.rs/" target="_blank" rel="noreferrer">
-    <img src="https://user-images.githubusercontent.com/958486/218346783-72be5ae3-b953-4dd7-b239-788a882fdad6.svg" alt="zustand" width="40" height="40"/>
-  </a> 
-  
-    
+<p align="center">
+  <a href="https://amanbagale.com.np">Portfolio</a> ·
+  <a href="mailto:amanbagale20@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/aman-bagale-a57061265/">LinkedIn</a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=a-mancodesss&style=flat-square&color=64748b&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
 
+---
+
+### About
+
+- Computer Engineering undergraduate at **IOE, Pulchowk Campus**.
+- Interested in backend systems, distributed computing, and applied AI.
+- Exploring **Deep Learning, NLP, and Low-Resource Document AI**.
+- Enjoy building things end-to-end, from system design to deployment.
+
+### Selected Projects
+
+| Project | Description |
+|---|---|
+| [InterviewPad](https://code.buggybug.tech) | Real-time collaborative coding and interview environment. |
+| [Go URL Shortener](https://bit.amanly.tech) | Backend-focused URL shortener built with Go. |
+| [More projects →](https://amanbagale.com.np) | Explore my work and experiments. |
+
+### Tech Stack
+
+**Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp,ts,go,py&theme=dark" alt="Languages"/>
+</p>
+
+**Backend & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,bun,postgres,mongodb,redis,docker,aws&theme=dark" alt="Backend and infrastructure"/>
+</p>
+
+**AI / Machine Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" alt="AI and machine learning"/>
+</p>
+
+**Frontend & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,figma,git,linux&theme=dark" alt="Frontend and tools"/>
+</p>
+
+### Certifications
+
+- **AWS Certified Solutions Architect – Associate (SAA)** · Amazon Web Services  
+  [Verify Credential ↗](https://cp.certmetrics.com/amazon/en/public/verify/credential/84f42baa271d4378957f476122ce6122)
+
+---
+
+### Research Interests
+
+- **Low-Resource NLP:** Language modeling and information extraction for underrepresented languages.
+- **Document AI:** OCR correction, document understanding, and layout-aware NER.
+- **Multimodal AI:** Integrating textual and visual representations for document intelligence.
+- **Efficient LLMs:** Model adaptation, fine-tuning, and inference optimization.
+
+### Research Experience
+
+**Undergraduate Research Project — Low-Resource Nepali Document AI**
+
+- Exploring an OCR correction and layout-aware information extraction pipeline for Nepali administrative documents.
+- Working with noisy–clean text pairs and annotated document images.
+- Investigating how OCR errors propagate into downstream Named Entity Recognition (NER).
+- Exploring transformer-based approaches including ByT5/mT5 and LayoutLMv3.
+  
+---
+
+### Experience
+
+**Backend Lead — Locus Open Source Team (LOST)**
+
+**Software Developer — VersoBid**
+- Worked with Supabase schemas, migrations, database triggers, Row Level Security, and backups.
+- Developed Deno Edge Functions, webhooks, and backend logging.
+- Contributed to React/Vite applications and eBay/PayPal integrations.
